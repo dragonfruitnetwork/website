@@ -20,6 +20,9 @@ const nextConfig: NextConfig = {
     images: {
         formats: ["image/avif", "image/webp"]
     },
+    experimental: {
+        agentUpgrade: false,
+    },
     async headers() {
         return [
             {source: "/:path*", headers: securityHeaders},
